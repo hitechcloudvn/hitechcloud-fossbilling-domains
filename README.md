@@ -1,12 +1,22 @@
-# HiTechCloud domain registrar for FOSSBilling
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud Domain Registrar for FOSSBilling: Registrar adapter for FOSSBilling, tested with .vn on version 0.8.9"></p>
 
-[Tiếng Việt](README.vi.md) · Part of the [HiTechCloud reseller modules](https://github.com/hitechcloudvn/hitechcloud-fossbilling-core)
+# HiTechCloud Domain Registrar for FOSSBilling
 
-FOSSBilling registrar adapter **HiTechCloud**: register, transfer and renew .vn and international domains on your my.hitechcloud.vn reseller account through the public User API.
+**English** · [Tiếng Việt](README.vi.md)
+
+FOSSBilling registrar adapter **HiTechCloud**. It registers, transfers and renews .vn and international domains on your [my.hitechcloud.vn](https://my.hitechcloud.vn) reseller account through the public User API. The adapter code lives in [hitechcloud-fossbilling-core](https://github.com/hitechcloudvn/hitechcloud-fossbilling-core) and is bundled in the release zip.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-fossbilling-domains-en.pptx), [PDF](docs/presentation/hitechcloud-fossbilling-domains-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the adapter does: Lookup; Register and transfer; Renewal and details; Nameservers and contacts; Lock and EPP code; Privacy protection"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Name looked up → Contact → Order → Payment"></p>
 
 ## Install
 
-1. Download `hitechcloud-fossbilling-domains-vX.Y.Z.zip` from [Releases](../../releases) and extract it into `library/Registrar/Adapter/` (you get `HiTechCloud.php` and the `HiTechCloud/` directory with dependencies).
+1. Download `hitechcloud-fossbilling-domains-vX.Y.Z.zip` from [Releases](https://github.com/hitechcloudvn/hitechcloud-fossbilling-domains/releases) and extract it into `library/Registrar/Adapter/` (you get `HiTechCloud.php` and the `HiTechCloud/` directory with dependencies).
 2. Admin → Domain registration → Registrars → install **HiTechCloud**, set the token (`hbuat_…`). *Test mode* = OTE sandbox.
 3. Assign the registrar to your TLDs (for example `.vn`) and set your selling prices.
 
@@ -39,3 +49,7 @@ FOSSBilling 0.8.9 against OTE: register .vn (contact + order + credit), nameserv
 ## License
 
 MIT
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
